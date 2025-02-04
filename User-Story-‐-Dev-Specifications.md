@@ -1,4 +1,4 @@
-Examples: [template](https://docs.google.com/spreadsheets/d/1en4uay-kDwNwSGyOWcFOPcw1cFblJuqI7S_jms5tii0/edit?gid=1971733224#gid=1971733224)
+Resource: [template](https://docs.google.com/spreadsheets/d/1en4uay-kDwNwSGyOWcFOPcw1cFblJuqI7S_jms5tii0/edit?gid=1971733224#gid=1971733224)
 
 ## Watchlist
 
