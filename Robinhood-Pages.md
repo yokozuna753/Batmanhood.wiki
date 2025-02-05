@@ -28,7 +28,7 @@
 ![12_Screenz Shot 2025-02-04 at 2 39 29 PM](https://github.com/user-attachments/assets/5df9318e-9ce8-47b7-9d0a-11c10c31f615)
 ![13_Screen Shot 2025-02-04 at 12 05 11 PM](https://github.com/user-attachments/assets/44583ecd-03ba-45ee-8d4c-ef0c67731633)
 
-# Stock Detail
+# Stock Detail feature flow
 ![00_Screen Shot 2025-02-05 at 4 45 19 PM](https://github.com/user-attachments/assets/74626a88-158e-4b4d-b137-ab8d49c28cdc)
 ![01_Screen Shot 2025-02-05 at 5 06 32 PM](https://github.com/user-attachments/assets/e42cdf71-7752-4904-bded-62d12f6ab900)
 ![02_Screen Shot 2025-02-05 at 5 32 01 PM](https://github.com/user-attachments/assets/92b5814d-fc08-4138-92fe-66ccd4f17e2e)
