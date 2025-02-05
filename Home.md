@@ -1,1 +1,1 @@
-Welcome to the Batmanhood wiki!
+Hello team! Click those links to view Robinhood pages ->
