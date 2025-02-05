@@ -10,8 +10,7 @@
 ## Account
 ![account](https://github.com/user-attachments/assets/ef09b7a2-b078-41d5-a6ea-88dbcdceba08)
 
-***
-## Watchlist feature flow
+# Watchlist feature flow
 ![00_landingPagec](https://github.com/user-attachments/assets/78da996d-be14-4296-b578-57fec074fe63)
 ![01_Screen Shot 2025-02-04 at 11 09 25 AM](https://github.com/user-attachments/assets/6166785a-1d91-4ce6-b443-91d20843626a)
 ![02_Screen Shot 2025-02-04 at 11 09 39 AM](https://github.com/user-attachments/assets/b49f4816-27e1-4c14-949e-46de3d3a8cb9)
@@ -29,9 +28,26 @@
 ![12_Screenz Shot 2025-02-04 at 2 39 29 PM](https://github.com/user-attachments/assets/5df9318e-9ce8-47b7-9d0a-11c10c31f615)
 ![13_Screen Shot 2025-02-04 at 12 05 11 PM](https://github.com/user-attachments/assets/44583ecd-03ba-45ee-8d4c-ef0c67731633)
 
-## Search feature flow
+# Stock Detail
+![00_Screen Shot 2025-02-05 at 4 45 19 PM](https://github.com/user-attachments/assets/74626a88-158e-4b4d-b137-ab8d49c28cdc)
+![01_Screen Shot 2025-02-05 at 5 06 32 PM](https://github.com/user-attachments/assets/e42cdf71-7752-4904-bded-62d12f6ab900)
+![02_Screen Shot 2025-02-05 at 5 32 01 PM](https://github.com/user-attachments/assets/92b5814d-fc08-4138-92fe-66ccd4f17e2e)
+![03_Screen Shot 2025-02-05 at 5 02 51 PM](https://github.com/user-attachments/assets/d9664a78-c476-47c5-90e8-7c481595ba70)
+![05_Screen Shot 2025-02-05 at 4 56 16 PM](https://github.com/user-attachments/assets/88c9e963-330c-4e7a-a07c-12d4b1cf55d9)
+![06_Screen Shot 2025-02-05 at 5 03 40 PM](https://github.com/user-attachments/assets/77292257-4cff-4a89-8e9c-d82450d31f78)
+![07_Screen Shot 2025-02-05 at 5 18 14 PM](https://github.com/user-attachments/assets/34eb3be6-7af7-4505-98e2-b72777d59d28)
+![08_Screen Shot 2025-02-05 at 5 18 25 PM](https://github.com/user-attachments/assets/d371d3a4-2eba-43f9-a1f5-57bda69dd350)
+![09_Screen Shot 2025-02-05 at 5 11 27 PM](https://github.com/user-attachments/assets/cba78bc9-a5bc-4319-9b79-48cdb6336561)
+![10_Screen Shot 2025-02-05 at 5 19 07 PM](https://github.com/user-attachments/assets/8dda560e-0c37-4cab-8bd2-2a9159b096be)
+![11_Screen Shot 2025-02-05 at 5 20 32 PM](https://github.com/user-attachments/assets/38bbf94f-276f-4c30-8856-df178c46adcc)
+![12_Screen Shot 2025-02-05 at 5 20 53 PM](https://github.com/user-attachments/assets/a33f147c-2a53-40f4-b577-f9c0261abce7)
+![13_Screen Shot 2025-02-05 at 5 23 34 PM](https://github.com/user-attachments/assets/0393b12e-5cd9-4611-bb27-2a880f396e9e)
+
+# Search feature flow
 ![00_Screen Shot 2025-02-05 at 3 49 22 PM](https://github.com/user-attachments/assets/704c8a74-3336-45aa-9daf-5053db2b17c8)
 ![01_Screen Shot 2025-02-05 at 3 51 04 PM](https://github.com/user-attachments/assets/d2c4219f-a009-4740-b0b5-0b1f09f18d5e)
 ![02_Screen Shot 2025-02-05 at 04_3 52 55 PM](https://github.com/user-attachments/assets/f6f21a2f-4377-4de4-808b-1cc827272566)
 ![03_Screen Shot 2025-02-05 at 4 00 22 PM](https://github.com/user-attachments/assets/0e964f8e-3f7a-4ccc-9b55-85e9c67c4887)
+
+
 
