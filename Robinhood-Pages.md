@@ -8,7 +8,8 @@
 ![landingPage](https://github.com/user-attachments/assets/b9155097-7ea4-4285-8f8e-b100fbb950a3)
 
 ## Account
-![account](https://github.com/user-attachments/assets/ef09b7a2-b078-41d5-a6ea-88dbcdceba08)
+![account2](https://github.com/user-attachments/assets/03762162-b106-4c26-a724-5f4a5e4c15e3)
+
 
 # Watchlist feature flow
 ![00_landingPagec](https://github.com/user-attachments/assets/78da996d-be14-4296-b578-57fec074fe63)
