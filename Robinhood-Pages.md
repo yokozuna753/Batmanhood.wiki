@@ -1,3 +1,5 @@
+# Foundational Components
+
 ## Login
 ![loginPage](https://github.com/user-attachments/assets/8dd64a15-c6cd-4c42-884d-f36c4f403d49)
 
@@ -10,11 +12,10 @@
 ## Account
 ![account2](https://github.com/user-attachments/assets/03762162-b106-4c26-a724-5f4a5e4c15e3)
 
-
 # Watchlist feature flow
 ![00_landingPagec](https://github.com/user-attachments/assets/78da996d-be14-4296-b578-57fec074fe63)
 ![01_Screen Shot 2025-02-04 at 11 09 25 AM](https://github.com/user-attachments/assets/6166785a-1d91-4ce6-b443-91d20843626a)
-![02_Screen Shot 2025-02-04 at 11 09 39 AM](https://github.com/user-attachments/assets/b49f4816-27e1-4c14-949e-46de3d3a8cb9)
+![Screen Shot 2025-02-05 at 10 48 40 AM](https://github.com/user-attachments/assets/afe8484e-1ac6-4923-b1d4-89cc5de97868)
 ![03_Screen Shot 2025-02-04 at 11 29 53 AM](https://github.com/user-attachments/assets/9e3048ed-6cbf-499f-9241-2f72195a0596)
 ![04_Screen Shot 2025-02-04 at 11 30 07 AM](https://github.com/user-attachments/assets/c9a24467-9c75-4068-aa8c-8f8fdbc46ae2)
 ![05_Screen Shot 2025-02-04 at 11 30 42 AM](https://github.com/user-attachments/assets/2cc1bf7c-f620-4347-a381-f4855d349988)
