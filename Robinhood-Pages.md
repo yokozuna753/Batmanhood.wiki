@@ -23,3 +23,8 @@
 ![13_Screen Shot 2025-02-04 at 12 05 11 PM](https://github.com/user-attachments/assets/44583ecd-03ba-45ee-8d4c-ef0c67731633)
 
 ## Search feature flow
+![00_Screen Shot 2025-02-05 at 3 49 22 PM](https://github.com/user-attachments/assets/704c8a74-3336-45aa-9daf-5053db2b17c8)
+![01_Screen Shot 2025-02-05 at 3 51 04 PM](https://github.com/user-attachments/assets/d2c4219f-a009-4740-b0b5-0b1f09f18d5e)
+![02_Screen Shot 2025-02-05 at 04_3 52 55 PM](https://github.com/user-attachments/assets/f6f21a2f-4377-4de4-808b-1cc827272566)
+![03_Screen Shot 2025-02-05 at 4 00 22 PM](https://github.com/user-attachments/assets/0e964f8e-3f7a-4ccc-9b55-85e9c67c4887)
+
