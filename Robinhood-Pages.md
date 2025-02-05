@@ -1,9 +1,16 @@
 ## Login
 ![loginPage](https://github.com/user-attachments/assets/8dd64a15-c6cd-4c42-884d-f36c4f403d49)
 
+## Nav
+![nav](https://github.com/user-attachments/assets/1ab185b0-6c1c-41e2-8054-6c4700ba456c)
+
 ## Landing
 ![landingPage](https://github.com/user-attachments/assets/b9155097-7ea4-4285-8f8e-b100fbb950a3)
 
+## Account
+![account](https://github.com/user-attachments/assets/ef09b7a2-b078-41d5-a6ea-88dbcdceba08)
+
+***
 ## Watchlist feature flow
 ![00_landingPagec](https://github.com/user-attachments/assets/78da996d-be14-4296-b578-57fec074fe63)
 ![01_Screen Shot 2025-02-04 at 11 09 25 AM](https://github.com/user-attachments/assets/6166785a-1d91-4ce6-b443-91d20843626a)
