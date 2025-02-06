@@ -13,12 +13,12 @@
    - user can delete stocks from their list - D
 
 3. Stock details
-- user can purchase a stock - C
-- users can read info on a stock - R
-- user can update shares/dollars- U
-- user can sell their shares - D
+  - user can purchase a stock - C
+  - users can read info on a stock - R
+  - user can update shares/dollars- U
+  - user can sell their shares - D
 
 4. Search 
-- user can create a search (typing in the search bar)
-- user can read the stocks that come up
+  - user can create a search (typing in the search bar)
+  - user can read the stocks that come up
 
