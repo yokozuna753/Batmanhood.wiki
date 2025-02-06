@@ -2,8 +2,6 @@
 
 ## Feature list:
 
-FULL CRUD FEATURES:
-
 1.  Portfolio
     - user assumes a portfolio - C
     - user views their portfolio performance - R
