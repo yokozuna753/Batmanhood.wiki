@@ -1,7 +1,6 @@
 # Batmanhood is a Robinhood Clone
 
 ## Feature list:
-
 1.  Portfolio
     - user assumes a portfolio - C
     - user views their portfolio performance - R
@@ -19,7 +18,6 @@
 - users can read info on a stock - R
 - user can update shares/dollars- U
 - user can sell their shares - D
-
 
 4. Search 
 - user can create a search (typing in the search bar)
