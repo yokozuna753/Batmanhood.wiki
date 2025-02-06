@@ -1,4 +1,4 @@
-# Batmanhood is a Robinhood Clone featuring the following functionality:
+# Batmanhood is a Robinhood Clone:
 
 1.  Portfolio
     - user assumes a portfolio - C
