@@ -1,7 +1,5 @@
-# Batmanhood is a Robinhood Clone
+# Batmanhood is a Robinhood Clone: Feature list:
 
-
-## Feature list:
 1.  Portfolio
     - user assumes a portfolio - C
     - user views their portfolio performance - R
