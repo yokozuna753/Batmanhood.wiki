@@ -10,7 +10,7 @@ Resource: [template](https://docs.google.com/spreadsheets/d/1en4uay-kDwNwSGyOWcF
 * Create/Edit List Modals
 * Select List Modal
 
-### Dependencies
+### Watchlist Components' Dependencies
 
 Routes
 1. Watchlist feature depends on the following routes:
